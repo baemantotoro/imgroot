@@ -5,7 +5,7 @@
   "weather_alert": true,
   "sipsung": "편재",
   "jinsi": "庚午",
-  "kospi": NaN,
-  "kospi_change": NaN,
-  "generated_at": "2026-12-05T05:32:18.008265"
+  "kospi": 5241.55,
+  "kospi_change": -5.01,
+  "generated_at": "2026-12-05T11:30:35.439364"
 }
