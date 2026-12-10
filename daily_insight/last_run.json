@@ -2,10 +2,10 @@
   "date": "2026-12-10",
   "pages_url": "https://baemantotoro.github.io/imgroot/daily_insight/2026_12/2026_12_10.html",
   "pages_ready": true,
-  "weather_alert": true,
+  "weather_alert": false,
   "sipsung": "정인",
   "jinsi": "乙亥",
-  "kospi": 5328.41,
-  "kospi_change": null,
-  "generated_at": "2026-12-10T05:31:45.030690"
+  "kospi": 5351.09,
+  "kospi_change": 1.71,
+  "generated_at": "2026-12-10T17:54:34.353702"
 }
