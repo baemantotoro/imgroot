@@ -1,11 +1,11 @@
 {
-  "date": "2026-12-26",
-  "pages_url": "https://baemantotoro.github.io/imgroot/daily_insight/2026_12/2026_12_26.html",
+  "date": "2026-12-27",
+  "pages_url": "https://baemantotoro.github.io/imgroot/daily_insight/2026_12/2026_12_27.html",
   "pages_ready": true,
-  "weather_alert": false,
-  "sipsung": "정재",
-  "jinsi": "辛卯",
+  "weather_alert": true,
+  "sipsung": "편관",
+  "jinsi": "壬辰",
   "kospi": 5246.43,
   "kospi_change": 0.44,
-  "generated_at": "2026-12-26T09:10:23.980735"
+  "generated_at": "2026-12-27T05:32:18.799181"
 }
